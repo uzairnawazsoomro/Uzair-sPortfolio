@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Uzair Ahmed — Artificial Intelligence Student and aspiring AI Engineer.">
+<title>Uzair Ahmed | Portfolio</title>
+<style>
+:root{--bg:#080d18;--panel:#101a2b;--text:#eef4ff;--muted:#aab7cc;--blue:#63b9ff;--line:#23334b}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 80% 10%,#142d4b 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#080d18eF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{max-width:1120px;margin:auto;padding:15px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-weight:800;font-size:1.35rem;letter-spacing:.5px}.logo span,.accent{color:var(--blue)}
+.links{display:flex;gap:18px;flex-wrap:wrap;align-items:center}.links a{font-size:.92rem;color:var(--muted)}.links a:hover{color:var(--blue)}
+main{max-width:1120px;margin:auto;padding:30px 24px 70px}
+section{padding:76px 0 28px;scroll-margin-top:75px}
+.hero{min-height:570px;display:grid;grid-template-columns:1.35fr .8fr;gap:48px;align-items:center;padding-top:48px}
+.eyebrow{color:var(--blue);text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:700}
+h1{font-size:clamp(2.7rem,6vw,4.7rem);line-height:1.08;margin:14px 0}
+h2{font-size:2.15rem;margin:8px 0 24px}h3{margin:0 0 10px}
+.hero h3{font-size:1.35rem;color:#c6d8ef;margin-bottom:16px}
+p{color:var(--muted);margin:0 0 16px}
+.btn{display:inline-block;padding:11px 19px;border-radius:10px;font-weight:700;margin:12px 9px 0 0;border:1px solid var(--blue)}
+.primary{background:var(--blue);color:#06101e}.secondary{color:var(--text)}
+.card{background:linear-gradient(145deg,#142238,#0d1727);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 18px 45px #0003}
+.profile{text-align:center;max-width:340px;justify-self:center;width:100%;padding:25px}
+.avatar{width:100%;max-width:265px;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:15px;border:2px solid #385b80}
+.profile h2{font-size:1.55rem;margin:15px 0 2px}.profile p{margin:0}.small{font-size:.88rem;margin-top:8px!important}
+.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:23px}.tag,.level{font-size:.82rem;color:#c8e6ff;background:#142b43;border:1px solid #294c70;padding:6px 11px;border-radius:30px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card h3{color:#eaf4ff}.card p:last-child{margin-bottom:0}
+.level{display:inline-block;margin-top:8px}
+.socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.socials a{border:1px solid var(--line);background:#101a2b;padding:10px 15px;border-radius:10px;color:#dceaff}
+.socials a:hover{border-color:var(--blue);color:var(--blue)}
+footer{text-align:center;border-top:1px solid var(--line);padding:25px;color:var(--muted);font-size:.9rem}
+@media(max-width:760px){nav{align-items:flex-start;flex-direction:column}.links{gap:12px}.hero{grid-template-columns:1fr;text-align:center;padding-top:35px}.profile{grid-row:1}.tags,.socials{justify-content:center}.grid{grid-template-columns:1fr}section{padding-top:55px}}
+</style>
+</head>
+<body>
+<header><nav>
+<a class="logo" href="#home">Uzair<span>.dev</span></a>
+<div class="links">
+<a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
+<a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+</div>
+</nav></header>
+<main>
+<section class="hero" id="home">
+<div>
+<div class="eyebrow">Welcome to my personal portfolio</div>
+<h1>Hi, I'm <span class="accent">Uzair Ahmed</span></h1>
+<h3>Artificial Intelligence Student</h3>
+<p>I'm a university student who enjoys coding, learning new technologies, and exploring the world of Artificial Intelligence. My goal is to grow into a skilled AI Engineer.</p>
+<a class="btn primary" href="#about">Explore My Portfolio</a>
+<a class="btn secondary" href="#contact">Connect With Me</a>
+<div class="tags"><span class="tag">C Programming</span><span class="tag">HTML</span><span class="tag">Python</span><span class="tag">MS Office</span></div>
+</div>
+<div class="card profile">
+<img class="avatar" src="assets/profile.webp" alt="Uzair Ahmed">
+<h2>Uzair Ahmed</h2>
+<p>Artificial Intelligence Student</p>
+<p class="small">Learning today. Building tomorrow.</p>
+</div>
+</section>
+<section id="about"><div class="eyebrow">Who I am</div><h2>About Me</h2>
+<div class="card"><p>I'm Uzair Ahmed, an Artificial Intelligence student at QUEST Nawabshah. I enjoy coding, learning new technologies, and exploring how technology can solve real-world problems. I am building my programming foundation step by step, especially in C programming and Python, while learning HTML and the basics of web development. My long-term goal is to become a skilled AI Engineer.</p></div>
+</section>
+<section id="education"><div class="eyebrow">My learning journey</div><h2>Education</h2>
+<div class="grid">
+<div class="card"><h3>QUEST Nawabshah</h3><p><strong>BS Artificial Intelligence</strong></p><p>Currently pursuing my undergraduate degree and developing a foundation in computing and Artificial Intelligence.</p></div>
+<div class="card"><h3>Continuous Learning</h3><p>Learning programming, problem-solving, computer applications, and web development through coursework and personal practice.</p></div>
+</div></section>
+<section id="skills"><div class="eyebrow">What I can do and what I'm learning</div><h2>My Skills</h2>
+<div class="grid">
+<div class="card"><h3>C Programming</h3><p>Learning programming fundamentals, variables, conditions, loops, arrays, functions, and logical problem-solving.</p><span class="level">Basic knowledge</span></div>
+<div class="card"><h3>HTML</h3><p>Currently learning HTML to build website structure using headings, paragraphs, links, images, lists, and forms.</p><span class="level">Currently learning</span></div>
+<div class="card"><h3>Python</h3><p>Currently learning Python fundamentals and practising how to write simple programs and improve problem-solving skills.</p><span class="level">Currently learning</span></div>
+<div class="card"><h3>MS Office</h3><p>Basic use of Microsoft Word, Excel, and PowerPoint for documents, spreadsheets, and presentations.</p><span class="level">Basic knowledge</span></div>
+</div>
+</section>
+<section id="projects"><div class="eyebrow">My work and goals</div><h2>Projects</h2>
+<div class="grid">
+<div class="card"><h3>Personal Portfolio</h3><p>This personal website introduces me and presents my education, skills, and learning journey.</p><span class="level">HTML · CSS</span></div>
+<div class="card"><h3>C Programming Practice</h3><p>Small C programs and exercises to strengthen my understanding of programming logic.</p><span class="level">C Programming</span></div>
+<div class="card"><h3>Future Python Projects</h3><p>Planning to create beginner-friendly Python projects as I continue learning the language.</p><span class="level">Learning · Building</span></div>
+</div></section>
+<section id="contact"><div class="eyebrow">Let's connect</div><h2>Contact & Social Links</h2>
+<div class="card"><p>I'm looking forward to connecting with people, learning from the developer community, and sharing my progress.</p>
+<div class="socials">
+<a href="https://x.com/" target="_blank" rel="noopener">X.com / Twitter ↗</a>
+<a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
+<a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+<a href="https://medium.com/" target="_blank" rel="noopener">Medium ↗</a>
+</div>
+<p style="margin-top:18px;font-size:.88rem">Social profile links currently lead to the platforms. Replace them with your own profile URLs after creating your accounts.</p>
+</div></section>
+</main>
+<footer>© 2026 Uzair Ahmed · Built with passion and a love for learning.</footer>
+</body></html>
